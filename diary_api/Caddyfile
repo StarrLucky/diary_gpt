@@ -1,0 +1,8 @@
+{
+    http_port 34
+    https_port 35
+}
+
+starrlucky.ddns.net:35 {
+    reverse_proxy diary-api:8000
+}
